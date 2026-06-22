@@ -1,0 +1,10 @@
+date,product,store,price
+2026-06-01,Milk,Walmart,4.99
+2026-06-08,Milk,Walmart,5.19
+2026-06-15,Milk,Walmart,5.29
+2026-06-01,Milk,Costco,4.49
+2026-06-08,Milk,Costco,4.59
+2026-06-15,Milk,Costco,4.69
+2026-06-01,Eggs,Walmart,3.99
+2026-06-08,Eggs,Walmart,4.09
+2026-06-15,Eggs,Walmart,4.19
